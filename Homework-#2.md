@@ -1,2 +1,2 @@
-Project Objective
+Project Objective:
 For this project our objective was to set up the Raspberry Pi to be connected to Temple's secure wireless network. We expected this to be more difficult than connecting to an average home network because of the security measures Temple has put in place. 
